@@ -7,7 +7,7 @@
 
 纯 Node.js 原生实现，**零第三方依赖**（无需 `npm install`），不修改客户端安装文件，同时原生支持 **Windows** 与 **WSL2** 跨系统自动注入。
 
-![Preview](imgs/img1.png)
+![Preview](imgs/preview.jpg)
 
 ---
 
