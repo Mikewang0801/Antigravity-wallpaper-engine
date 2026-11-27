@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-wallpaper-engine",
+  "displayName": "Antigravity Wallpaper Engine",
+  "description": "Play local Wallpaper Engine Video / Web / Scene (.pkg/.tex) and custom wallpapers inside Antigravity (Windows & WSL2) with zero third-party dependencies.",
+  "version": "1.0.0",
+  "author": "Mikewang0801"
+}

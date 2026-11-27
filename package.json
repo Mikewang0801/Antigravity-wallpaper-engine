@@ -1,0 +1,36 @@
+{
+  "name": "antigravity-wallpaper-engine",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Mikewang0801",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mikewang0801/Antigravity-wallpaper-engine.git"
+  },
+  "homepage": "https://github.com/Mikewang0801/Antigravity-wallpaper-engine#readme",
+  "bugs": {
+    "url": "https://github.com/Mikewang0801/Antigravity-wallpaper-engine/issues"
+  },
+  "type": "module",
+  "description": "Play local Wallpaper Engine Video / Web / Scene (.pkg/.tex) and custom wallpapers inside Antigravity (Windows & WSL2). Zero dependencies.",
+  "keywords": [
+    "antigravity",
+    "wallpaper",
+    "wallpaper-engine",
+    "scene",
+    "wsl2",
+    "cdp",
+    "theme"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "list": "node src/cli.js --list",
+    "preview": "node src/cli.js --serve-only",
+    "launch": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/launch.ps1",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1",
+    "test": "node --test"
+  }
+}
