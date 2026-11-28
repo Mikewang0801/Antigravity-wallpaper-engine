@@ -32,6 +32,28 @@
       html.ag-wallpaper-active .agy-sheet,
       html.ag-wallpaper-active .agy-shell .bg-sidebar:not([role="dialog"]):not([role="menu"]),
       html.ag-wallpaper-active .ag-wallpaper-shell { background-color: transparent !important; }
+      /* Remove the inset shell seams without changing the resize hit area. */
+      html.ag-wallpaper-active .agy-inset-shell {
+        --card-edge: transparent !important;
+        --sash-line: transparent !important;
+        --sash-glow: transparent !important;
+        --shell-canvas: transparent !important;
+      }
+      html.ag-wallpaper-active .agy-sheet[data-sheet-inset] [data-main-content-body],
+      html.ag-wallpaper-active .agy-inset-shell [data-side-panel-body] {
+        background-color: transparent !important;
+        border-radius: 0 !important;
+      }
+      html.ag-wallpaper-active .agy-sheet[data-sheet-inset] [data-main-content-body]::after,
+      html.ag-wallpaper-active .agy-inset-shell [data-side-panel-body]::after,
+      html.ag-wallpaper-active .agy-sheet[data-sheet-inset] [data-hoisted-slot-rim="side"] {
+        box-shadow: none !important;
+      }
+      /* Only the non-interactive bottom fade in the chat scroll area, not the composer. */
+      html.ag-wallpaper-active [data-main-content-body] .relative.self-stretch.flex-grow.basis-0.min-h-0
+        > div.absolute.bottom-0.z-10.pointer-events-none.left-4 {
+        background-image: none !important;
+      }
       html.ag-wallpaper-active .monaco-workbench,
       html.ag-wallpaper-active .monaco-workbench .part,
       html.ag-wallpaper-active .monaco-workbench .editor-container,
